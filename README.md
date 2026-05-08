@@ -1,2 +1,2 @@
 # certificates
-certificates of nascom,ibm,and video
+certificates of cisco,ibm,and video
